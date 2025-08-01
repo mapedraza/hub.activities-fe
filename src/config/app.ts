@@ -10,23 +10,41 @@ export const SIDEBAR_EXPAND_WIDTH = 280;
 export const SIDEBAR_COLLAPSED_WIDTH = 72;
 export const APP_MENU: Record<string, { name: string, routes: IDashboardMenus[] }> = {
   main: {
-    name: 'Core',
+    name: 'General',
     routes: [
       {
-        title: 'Dashboard',
+        title: 'Estado general',
         icon: 'LayoutDashboard',
-        path: 'home',
+        path: 'overview',
       },
       {
-        title: 'Tasks',
-        icon: 'ClipboardCheck',
-        path: 'task',
-        description: 'Manage Tasks'
+        title: 'Contactos',
+        icon: 'CircleUser',
+        path: 'contacts',
+        description: 'Gestionar Contactos'
+      },
+      {
+        title: 'Organizaciones',
+        icon: 'Building2',
+        path: 'organizations',
+        description: 'Gestionar Organizaciones'
+      },
+      {
+        title: 'Actividades',
+        icon: 'Handshake',
+        path: 'activities',
+        description: 'Gestionar Actividades'
+      },
+      {
+        title: 'Carga de datos',
+        icon: 'FileUp',
+        path: 'data-upload',
+        description: 'Gestionar Carga de datos'
       },
     ],
   },
   settings: {
-    name: 'General',
+    name: 'Configuración',
     routes: [
       {
         path: 'user',

@@ -34,9 +34,9 @@ const toggleMode = () => {
     <div class="w-24 hidden lg:block">
       <Breadcrumb />
     </div>
-    <div class="w-2/5 hidden lg:block">
+    <!-- <div class="w-2/5 hidden lg:block">
       <GlobalSearchPopover />
-    </div>
+    </div> -->
     <Button
       variant="outline"
       class="p-[6px] w-8 h-8 transition-all duration-200 block lg:hidden"

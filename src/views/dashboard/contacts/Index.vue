@@ -82,7 +82,7 @@ const columns: ColumnDef<IData>[] = [
 
 <template>
   <div>
-    <page-header title="Tasks"></page-header>
+    <page-header title="Contactos"></page-header>
     <DataTable :columns="columns" :data="tasks"></DataTable>
   </div>
 </template>

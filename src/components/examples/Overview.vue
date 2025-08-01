@@ -23,7 +23,6 @@ const data = [
     <VisStackedBar
       :x="(d: Data, i: number) => i"
       :y="(d: Data) => d.total"
-      color="#41b883"
       :rounded-corners="4"
       :bar-padding="0.15"
     />
@@ -32,7 +31,7 @@ const data = [
       :num-ticks="data.length"
       :tick-format="(index: number) => data[index]?.name"
       :grid-line="false"
-      :tick-line="false" color="#888888"
+      :tick-line="false" color="#000000"
     />
     <VisAxis
       type="y"

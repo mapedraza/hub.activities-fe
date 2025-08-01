@@ -28,7 +28,9 @@ const menus = computed(() => Object.entries(APP_MENU).map(([key, value]) => ({
 ));
 
 const handleNavigate = (path: string) => {
-  router.push(path);
+  // Use absolute path to prevent nested route issues
+  const absolutePath = path.startsWith('/') ? path : `/dashboard/${path}`;
+  router.push(absolutePath);
   if (window.innerWidth < 1025) {
     store.toggleSidebar();
   }
@@ -50,7 +52,7 @@ const toggleSidebar = () => {
             <transition name="fade">
               <h2 v-show="store.sidebarExpanded" class="text-2xl font-semibold flex items-center">
                 <span class="text-foreground"><span class="mr-2 flex items-center"><Icon name="Boxes" /></span></span>
-                Dashcn
+                Actividades
               </h2>
             </transition>
             <Button
@@ -100,7 +102,7 @@ const toggleSidebar = () => {
               </li>
             </ul>
           </div>
-          <div class="border-b-[1px] transition-all" :class="store.sidebarExpanded ? 'p-4' : 'p-2'">
+          <!-- <div class="border-b-[1px] transition-all" :class="store.sidebarExpanded ? 'p-4' : 'p-2'">
             <p
               v-show="store.sidebarExpanded"
               class="uppercase text-xs font-light text-gray-400 mb-2 tracking-widest transition-all duration-300 delay-100"
@@ -158,7 +160,7 @@ const toggleSidebar = () => {
                 </TooltipProvider>
               </li>
             </ul>
-          </div>
+          </div> -->
         </ScrollArea>
       </div>
 

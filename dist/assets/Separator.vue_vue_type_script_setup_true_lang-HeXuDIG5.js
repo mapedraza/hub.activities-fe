@@ -1,0 +1,2 @@
+import{d as n,k as c,h as l,m as p,u as s,a as i,aE as u,o as d}from"./index-BzTbMgQj.js";const _=n({__name:"Separator",props:{orientation:{},decorative:{type:Boolean},asChild:{type:Boolean},as:{},class:{}},setup(o){const e=o,r=c(()=>{const{class:t,...a}=e;return a});return(t,a)=>(d(),l(s(u),p(r.value,{class:s(i)("shrink-0 bg-border",e.orientation==="vertical"?"w-px h-full":"h-px w-full",e.class)}),null,16,["class"]))}});export{_};
+//# sourceMappingURL=Separator.vue_vue_type_script_setup_true_lang-HeXuDIG5.js.map

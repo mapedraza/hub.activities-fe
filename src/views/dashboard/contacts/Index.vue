@@ -83,6 +83,9 @@ const columns: ColumnDef<IData>[] = [
 <template>
   <div>
     <page-header title="Contactos"></page-header>
-    <DataTable :columns="columns" :data="tasks"></DataTable>
+    <p v-if="$route.params.id" class="text-muted-foreground">
+      Details {{ $route.params.id }}
+    </p>
+    <DataTable :columns="columns" :data="tasks" v-if="true"></DataTable>
   </div>
 </template>

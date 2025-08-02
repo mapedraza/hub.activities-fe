@@ -43,7 +43,20 @@ const router = createRouter({
         {
           path: 'contacts',
           name: 'contacts',
-          component: () => import('@/views/dashboard/contacts/Index.vue'),
+          children: [
+            {
+              path: '',
+              component: () => import('@/views/dashboard/contacts/Index.vue'),
+            },
+            {
+              path: ':id',
+              name: 'contact_details',
+              component: () => import('@/views/dashboard/contacts/Details.vue'),
+              meta: {
+                title: 'Details',
+              } as RouteMeta & IRouteMeta
+            }
+          ],
           meta: {
             title: 'Contacts',
           } as RouteMeta & IRouteMeta
